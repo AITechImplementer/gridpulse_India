@@ -1,0 +1,40 @@
+{
+  "name": "xgboost",
+  "version": 1,
+  "created_at": "2026-11-25T07:04:48.510983+00:00",
+  "path": "/Users/moni/Documents/final_sem_app/gridpulse/gridpulse_ml_service/python_space/artifacts/xgboost/v1",
+  "metrics": {
+    "rmse": 11.677,
+    "mae": 6.207,
+    "mape_pct": 1.304,
+    "rmse_by_region": {
+      "ER": 0.846,
+      "NER": 4.17,
+      "NR": 3.958,
+      "SR": 17.213,
+      "WR": 18.753
+    },
+    "validation_rows": 145
+  },
+  "params": {
+    "n_estimators": 600,
+    "max_depth": 6,
+    "learning_rate": 0.05,
+    "subsample": 0.9,
+    "colsample_bytree": 0.9,
+    "min_child_weight": 3,
+    "reg_lambda": 1.0,
+    "objective": "reg:squarederror",
+    "tree_method": "hist",
+    "random_state": 42,
+    "n_jobs": 2
+  },
+  "training": {
+    "rows": 1440,
+    "validation_cutoff": "2026-10-31T04:00:00+00:00",
+    "data_start": "2026-10-25T18:30:00+00:00",
+    "data_end": "2026-10-31T18:00:00+00:00"
+  },
+  "mlflow_run_id": null,
+  "label": "v1"
+}
